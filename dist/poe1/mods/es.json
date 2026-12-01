@@ -12475,7 +12475,7 @@
   "MonsterModInfernoBolt": "contraatacante de llamas",
   "MonsterModInnocenceTouched": "<if:MS>{tocado por Inocencia}<elif:FS>{tocada por Inocencia}<elif:MP>{tocados por Inocencia}<elif:FP>{tocadas por Inocencia}",
   "MonsterModKitavaTouched": "<if:MS>{tocado por Kitava}<elif:FS>{tocada por Kitava}<elif:MP>{tocados por Kitava}<elif:FP>{tocadas por Kitava}",
-  "MonsterModKurgalsGasp": "Alcance de Kurgal",
+  "MonsterModKurgalsGasp": "Grito de Kurgal",
   "MonsterModLifeRegeneration": "<if:MS>{de la hidra}<elif:FS>{de la hidra}<elif:MP>{de la hidra}<elif:FP>{de la hidra}",
   "MonsterModLightningBeacon": "<if:MS>{de muerte electrocutante}<elif:FS>{de muerte electrocutante}<elif:MP>{de muerte electrocutante}<elif:FP>{de muerte electrocutante}",
   "MonsterModLightningMirage": "contraatacante de rayo",

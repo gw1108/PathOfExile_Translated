@@ -12475,7 +12475,7 @@
   "MonsterModInfernoBolt": "de la Riposte enflammée",
   "MonsterModInnocenceTouched": "<if:MS>{Élu d'Innocence}<elif:FS>{Élue d'Innocence}<elif:MP>{Élus d'Innocence}<elif:FP>{Élues d'Innocence}",
   "MonsterModKitavaTouched": "<if:MS>{Élu de Kitava}<elif:FS>{Élue de Kitava}<elif:MP>{Élus de Kitava}<elif:FP>{Élues de Kitava}",
-  "MonsterModKurgalsGasp": "Souffle de Kurgal",
+  "MonsterModKurgalsGasp": "Souffle de Kurgal ",
   "MonsterModLifeRegeneration": "de l'Hydre",
   "MonsterModLightningBeacon": "de la Mort électrocutante",
   "MonsterModLightningMirage": "de la Riposte foudroyante",

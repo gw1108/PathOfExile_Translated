@@ -1215,7 +1215,7 @@
   "shrine_greater_cold": "你的周圍持續放出冰霜新星，且你獲得等同於一部分物理傷害的額外冰冷傷害",
   "shrine_greater_lightning": "你的周圍持續放出閃電新星，且你獲得等同於一部分物理傷害的額外閃電傷害",
   "shrine_greater_skeleton": "你將被骷髏所圍繞，且你獲得等同於一部分物理傷害的額外混沌傷害",
-  "shrine_greed": "你擁有額外物品稀有度和增加物品數量。同時你增加承受傷害。",
+  "shrine_greed": "你擁有額外物品稀有度和增加物品數量。",
   "shrine_lesser_brutal": "你擊中時會造成擊退，且增加傷害和暈眩持續時間",
   "shrine_lesser_massive": "你增加生命、範圍效果、和體型",
   "shrine_lightning": "你的周圍持續的放電",
